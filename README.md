@@ -1,3 +1,5 @@
+**Team Bastion placed 23rd overall in IMC Prosperity 4 (2026), a global algorithmic trading competition.**
+
 IMC Prosperity 4, 2026 edition, was a global algorithmic trading competition with thousands of teams from around the world. Over five rounds spread across roughly two weeks, teams trade a fictional set of products in space, with the goal of growing as much virtual capital ("XIRECS") as possible.
 
 Each round has two parts:
